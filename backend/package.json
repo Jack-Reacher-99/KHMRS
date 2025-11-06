@@ -1,0 +1,69 @@
+{
+  "name": "hotel_management_system",
+  "version": "1.0.0",
+  "description": "Hotel Reservation System - CS6003ES Advanced Software Engineering Coursework",
+  "main": "server.js",
+  "scripts": {
+    "test": "cross-env NODE_ENV=test jest --coverage --verbose --runInBand",
+    "test:watch": "cross-env NODE_ENV=test jest --watch",
+    "test:unit": "cross-env NODE_ENV=test jest --testPathPattern=Tests/unit",
+    "test:integration": "cross-env NODE_ENV=test jest --testPathPattern=Tests/integration",
+    "test:coverage": "cross-env NODE_ENV=test jest --coverage --coverageReporters=text --coverageReporters=html",
+    "start": "node server.js",
+    "start:dev": "cross-env NODE_ENV=dev nodemon server.js",
+    "start:test": "cross-env NODE_ENV=test node server.js",
+    "start:prod": "cross-env NODE_ENV=production node server.js",
+    "seed": "node Utils/seedDatabase.js",
+    "seed:data": "node Utils/seedData.js",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,json,md}\""
+  },
+  "author": "E218795, E264661, E265534",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.3.0",
+    "helmet": "^7.1.0",
+    "joi": "^17.12.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0",
+    "node-cron": "^4.2.1",
+    "node-schedule": "^2.1.1",
+    "nodemailer": "^6.9.8",
+    "socket.io": "^4.8.1",
+    "stripe": "^14.25.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.56.0",
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^9.1.6",
+    "nodemon": "^3.0.2",
+    "prettier": "^3.1.1",
+    "supertest": "^6.3.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "**/*.js",
+      "!node_modules/**",
+      "!coverage/**",
+      "!Tests/**",
+      "!jest.config.js"
+    ],
+    "testMatch": [
+      "**/Tests/**/*.test.js"
+    ],
+    "setupFilesAfterEnv": [
+      "./Tests/setup.js"
+    ]
+  }
+}

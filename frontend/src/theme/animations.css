@@ -1,0 +1,593 @@
+/* Background Animation Keyframes - Light Mode */
+@keyframes backgroundMorphLight {
+  0% {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  }
+  25% {
+    background: linear-gradient(135deg, #764ba2 0%, #f093fb 50%, #667eea 100%);
+  }
+  50% {
+    background: linear-gradient(135deg, #f093fb 0%, #667eea 50%, #764ba2 100%);
+  }
+  75% {
+    background: linear-gradient(135deg, #764ba2 0%, #f093fb 50%, #667eea 100%);
+  }
+  100% {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  }
+}
+
+/* Background Animation Keyframes - Dark Mode */
+@keyframes backgroundMorphDark {
+  0% {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+  }
+  25% {
+    background: linear-gradient(135deg, #0d0d0d 0%, #1e1e3e 50%, #1a237e 100%);
+  }
+  50% {
+    background: linear-gradient(135deg, #0f0f23 0%, #16213e 50%, #0a0a0a 100%);
+  }
+  75% {
+    background: linear-gradient(135deg, #0d0d0d 0%, #1e1e3e 50%, #1a237e 100%);
+  }
+  100% {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+  }
+}
+
+/* Aurora Glow Animation - Light Mode */
+@keyframes auroraGlowLight {
+  0% {
+    background: radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+  10% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.16) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.16) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  20% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.17) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.17) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  30% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.18) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.18) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  40% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.19) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.19) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  50% {
+    background: radial-gradient(circle at 30% 70%, rgba(25, 25, 112, 0.2) 0%, transparent 50%), radial-gradient(circle at 70% 30%, rgba(255, 182, 193, 0.2) 0%, transparent 50%);
+    filter: hue-rotate(30deg) brightness(1.1) saturate(1.25) blur(2.5px);
+  }
+  60% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.19) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.19) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  70% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.18) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.18) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  80% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.17) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.17) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  90% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.16) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.16) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  100% {
+    background: radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.2) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+}
+
+/* Aurora Glow Animation - Dark Mode */
+@keyframes auroraGlowDark {
+  0% {
+    background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+  10% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.32) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.32) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  20% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.34) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.34) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  30% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.36) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.36) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  40% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.38) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.38) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  50% {
+    background: radial-gradient(circle at 30% 70%, rgba(25, 25, 112, 0.4) 0%, transparent 50%), radial-gradient(circle at 70% 30%, rgba(255, 182, 193, 0.4) 0%, transparent 50%);
+    filter: hue-rotate(30deg) brightness(1.1) saturate(1.25) blur(2.5px);
+  }
+  60% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.38) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.38) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  70% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.36) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.36) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  80% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.34) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.34) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  90% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.32) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.32) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  100% {
+    background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+}
+
+@keyframes auroraGlow {
+  0% {
+    background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+  10% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.32) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.32) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  20% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.34) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.34) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  30% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.36) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.36) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  40% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.38) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.38) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  50% {
+    background: radial-gradient(circle at 30% 70%, rgba(25, 25, 112, 0.4) 0%, transparent 50%), radial-gradient(circle at 70% 30%, rgba(255, 182, 193, 0.4) 0%, transparent 50%);
+    filter: hue-rotate(30deg) brightness(1.1) saturate(1.25) blur(2.5px);
+  }
+  60% {
+    background: radial-gradient(circle at 28% 72%, rgba(75, 0, 130, 0.38) 0%, transparent 50%), radial-gradient(circle at 72% 28%, rgba(255, 105, 180, 0.38) 0%, transparent 50%);
+    filter: hue-rotate(24deg) brightness(1.08) saturate(1.2) blur(2px);
+  }
+  70% {
+    background: radial-gradient(circle at 26% 74%, rgba(106, 13, 173, 0.36) 0%, transparent 50%), radial-gradient(circle at 74% 26%, rgba(255, 62, 165, 0.36) 0%, transparent 50%);
+    filter: hue-rotate(18deg) brightness(1.06) saturate(1.15) blur(1.5px);
+  }
+  80% {
+    background: radial-gradient(circle at 24% 76%, rgba(138, 43, 226, 0.34) 0%, transparent 50%), radial-gradient(circle at 76% 24%, rgba(255, 20, 147, 0.34) 0%, transparent 50%);
+    filter: hue-rotate(12deg) brightness(1.04) saturate(1.1) blur(1px);
+  }
+  90% {
+    background: radial-gradient(circle at 22% 78%, rgba(130, 31, 212, 0.32) 0%, transparent 50%), radial-gradient(circle at 78% 22%, rgba(255, 70, 152, 0.32) 0%, transparent 50%);
+    filter: hue-rotate(6deg) brightness(1.02) saturate(1.05) blur(0.5px);
+  }
+  100% {
+    background: radial-gradient(circle at 20% 80%, rgba(120, 119, 198, 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255, 119, 198, 0.3) 0%, transparent 50%);
+    filter: hue-rotate(0deg) brightness(1) saturate(1) blur(0px);
+  }
+}
+
+@keyframes starTwinkle {
+  0% {
+    opacity: 0.6;
+    transform: scale(1) rotate(0deg);
+  }
+  20% {
+    opacity: 0.7;
+    transform: scale(1.05) rotate(72deg);
+  }
+  40% {
+    opacity: 0.9;
+    transform: scale(1.15) rotate(144deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.2) rotate(216deg);
+  }
+  80% {
+    opacity: 0.8;
+    transform: scale(1.1) rotate(288deg);
+  }
+  100% {
+    opacity: 0.6;
+    transform: scale(1) rotate(360deg);
+  }
+}
+
+/* Enhanced Galaxy Star Field */
+@keyframes galaxyTwinkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    opacity: 0.8;
+    transform: scale(1.3) rotate(90deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5) rotate(180deg);
+  }
+  75% {
+    opacity: 0.6;
+    transform: scale(1.2) rotate(270deg);
+  }
+}
+
+@keyframes nebulaPulse {
+  0%, 100% {
+    opacity: 0.1;
+    transform: scale(1) rotate(0deg);
+  }
+  33% {
+    opacity: 0.3;
+    transform: scale(1.1) rotate(120deg);
+  }
+  66% {
+    opacity: 0.2;
+    transform: scale(0.9) rotate(240deg);
+  }
+}
+
+@keyframes cosmicDust {
+  0%, 100% {
+    opacity: 0.05;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    opacity: 0.15;
+    transform: translate(10px, -5px) rotate(90deg);
+  }
+  50% {
+    opacity: 0.25;
+    transform: translate(-5px, 10px) rotate(180deg);
+  }
+  75% {
+    opacity: 0.1;
+    transform: translate(5px, 5px) rotate(270deg);
+  }
+}
+
+/* Floating Particles Animation */
+@keyframes floatParticle1 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+    opacity: 0.3;
+  }
+  25% {
+    transform: translateY(-20px) translateX(10px) rotate(90deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-40px) translateX(-10px) rotate(180deg);
+    opacity: 0.4;
+  }
+  75% {
+    transform: translateY(-20px) translateX(5px) rotate(270deg);
+    opacity: 0.5;
+  }
+}
+
+@keyframes floatParticle2 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+    opacity: 0.2;
+  }
+  33% {
+    transform: translateY(-30px) translateX(-15px) rotate(120deg);
+    opacity: 0.5;
+  }
+  66% {
+    transform: translateY(-15px) translateX(20px) rotate(240deg);
+    opacity: 0.3;
+  }
+}
+
+@keyframes floatParticle3 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translateY(-25px) translateX(8px) rotate(180deg);
+    opacity: 0.7;
+  }
+}
+
+/* Dynamic Particle System */
+@keyframes particleFloat1 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    opacity: 0.4;
+  }
+  25% {
+    transform: translateY(-15px) translateX(8px) scale(1.2) rotate(90deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-30px) translateX(-5px) scale(0.8) rotate(180deg);
+    opacity: 0.6;
+  }
+  75% {
+    transform: translateY(-15px) translateX(3px) scale(1.1) rotate(270deg);
+    opacity: 0.7;
+  }
+}
+
+@keyframes particleFloat2 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    opacity: 0.3;
+  }
+  33% {
+    transform: translateY(-20px) translateX(-10px) scale(1.3) rotate(120deg);
+    opacity: 0.9;
+  }
+  66% {
+    transform: translateY(-10px) translateX(15px) scale(0.7) rotate(240deg);
+    opacity: 0.5;
+  }
+}
+
+@keyframes particleFloat3 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-18px) translateX(6px) scale(1.4) rotate(180deg);
+    opacity: 0.85;
+  }
+}
+
+@keyframes particleFloat4 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    opacity: 0.25;
+  }
+  25% {
+    transform: translateY(-12px) translateX(-8px) scale(0.9) rotate(90deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-24px) translateX(12px) scale(1.1) rotate(180deg);
+    opacity: 0.75;
+  }
+  75% {
+    transform: translateY(-12px) translateX(-4px) scale(1.2) rotate(270deg);
+    opacity: 0.55;
+  }
+}
+
+@keyframes particleFloat5 {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) scale(1) rotate(0deg);
+    opacity: 0.2;
+  }
+  20% {
+    transform: translateY(-8px) translateX(12px) scale(1.3) rotate(72deg);
+    opacity: 0.7;
+  }
+  40% {
+    transform: translateY(-16px) translateX(-6px) scale(0.8) rotate(144deg);
+    opacity: 0.5;
+  }
+  60% {
+    transform: translateY(-24px) translateX(9px) scale(1.1) rotate(216deg);
+    opacity: 0.8;
+  }
+  80% {
+    transform: translateY(-16px) translateX(-3px) scale(0.9) rotate(288deg);
+    opacity: 0.4;
+  }
+}
+
+/* Interactive Hover Effects */
+@keyframes buttonGlow {
+  0% {
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5), 0 0 30px rgba(102, 126, 234, 0.3);
+  }
+  100% {
+    box-shadow: 0 4px 16px rgba(102, 126, 234, 0.3);
+  }
+}
+
+@keyframes inputFocus {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+  }
+  50% {
+    transform: scale(1.01);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.3);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.2);
+  }
+}
+
+/* Utility Classes */
+.animate-background-morph-light {
+  animation: backgroundMorphLight 45s ease-in-out infinite;
+}
+
+.animate-background-morph-dark {
+  animation: backgroundMorphDark 45s ease-in-out infinite;
+}
+
+.animate-aurora-glow-light {
+  animation: auroraGlowLight 30s ease-in-out infinite;
+}
+
+.animate-aurora-glow-dark {
+  animation: auroraGlowDark 30s ease-in-out infinite;
+}
+
+.animate-aurora-glow {
+  animation: auroraGlow 30s ease-in-out infinite;
+}
+
+.animate-star-twinkle {
+  animation: starTwinkle 25s ease-in-out infinite;
+}
+
+.animate-galaxy-twinkle {
+  animation: galaxyTwinkle 35s ease-in-out infinite;
+}
+
+.animate-nebula-pulse {
+  animation: nebulaPulse 40s ease-in-out infinite;
+}
+
+.animate-cosmic-dust {
+  animation: cosmicDust 50s ease-in-out infinite;
+}
+
+.animate-float-particle-1 {
+  animation: floatParticle1 20s ease-in-out infinite;
+}
+
+.animate-float-particle-2 {
+  animation: floatParticle2 25s ease-in-out infinite;
+}
+
+.animate-float-particle-3 {
+  animation: floatParticle3 30s ease-in-out infinite;
+}
+
+.animate-particle-float-1 {
+  animation: particleFloat1 22s ease-in-out infinite;
+}
+
+.animate-particle-float-2 {
+  animation: particleFloat2 28s ease-in-out infinite;
+}
+
+.animate-particle-float-3 {
+  animation: particleFloat3 35s ease-in-out infinite;
+}
+
+.animate-particle-float-4 {
+  animation: particleFloat4 26s ease-in-out infinite;
+}
+
+.animate-particle-float-5 {
+  animation: particleFloat5 32s ease-in-out infinite;
+}
+
+.animate-button-glow {
+  animation: buttonGlow 2s ease-in-out infinite;
+}
+
+.animate-input-focus {
+  animation: inputFocus 0.3s ease-out;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-background-morph-light,
+  .animate-background-morph-dark,
+  .animate-aurora-glow-light,
+  .animate-aurora-glow-dark,
+  .animate-star-twinkle,
+  .animate-galaxy-twinkle,
+  .animate-nebula-pulse,
+  .animate-cosmic-dust,
+  .animate-float-particle-1,
+  .animate-float-particle-2,
+  .animate-float-particle-3,
+  .animate-particle-float-1,
+  .animate-particle-float-2,
+  .animate-particle-float-3,
+  .animate-particle-float-4,
+  .animate-particle-float-5,
+  .animate-button-glow,
+  .animate-input-focus {
+    animation: none;
+  }
+}
+
+/* Accessibility: High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .animate-background-morph-light,
+  .animate-background-morph-dark {
+    animation-duration: 120s; /* Slower animations for better visibility */
+  }
+
+  .animate-star-twinkle,
+  .animate-galaxy-twinkle {
+    opacity: 0.8; /* More visible stars */
+  }
+}
+
+/* Accessibility: Focus Management */
+.animate-focus-visible:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Screen Reader Only Content */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Animation Pause Control */
+.animation-paused * {
+  animation-play-state: paused !important;
+}
+
+/* Performance Optimizations */
+.animate-will-change {
+  will-change: transform, opacity;
+}
+
+.animate-gpu-accelerated {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Reduce motion for low-performance devices */
+@media (max-width: 768px) {
+  .animate-background-morph-light,
+  .animate-background-morph-dark {
+    animation-duration: 60s; /* Slower on mobile */
+  }
+
+  .animate-star-twinkle {
+    animation-duration: 40s; /* Less frequent twinkling */
+  }
+}
+
+/* Battery optimization - reduce animations when battery is low */
+@media (prefers-reduced-motion: reduce) {
+  .animate-background-morph-light,
+  .animate-background-morph-dark {
+    animation-duration: 120s; /* Much slower when motion is reduced */
+  }
+}

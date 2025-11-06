@@ -1,0 +1,110 @@
+{
+    "info": {
+      "name": "Hotel Management API - Full",
+      "_postman_id": "b1234567-89ab-cdef-0123-456789abcdef",
+      "description": "Full Postman collection for Hotel Management Backend",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Customer",
+        "item": [
+          { "name": "Create Customer", "request": { "method": "POST", "header": [{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"NIC\": \"123456789V\",\n  \"first_name\": \"John\",\n  \"last_name\": \"Doe\",\n  \"email\": \"john@example.com\",\n  \"contact_no\": \"0771234567\"\n}"}, "url":{"raw":"http://localhost:5000/api/customers"}} },
+          { "name": "Get All Customers", "request": { "method": "GET", "url":{"raw":"http://localhost:5000/api/customers"}} },
+          { "name": "Get Customer by ID", "request": { "method": "GET", "url":{"raw":"http://localhost:5000/api/customers/{{customerId}}"}} },
+          { "name": "Update Customer", "request": { "method": "PUT", "header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"first_name\": \"Jane\" }"}, "url":{"raw":"http://localhost:5000/api/customers/{{customerId}}"}} },
+          { "name": "Delete Customer", "request": { "method": "DELETE", "url":{"raw":"http://localhost:5000/api/customers/{{customerId}}"}} }
+        ]
+      },
+      {
+        "name": "User / Auth",
+        "item": [
+          { "name": "Register User", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"username\": \"testuser\",\n  \"password\": \"123456\",\n  \"first_name\": \"John\",\n  \"last_name\": \"Doe\"\n}"}, "url":{"raw":"http://localhost:5000/api/auth/register"}} },
+          { "name": "Login User", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"username\": \"testuser\",\n  \"password\": \"123456\"\n}"}, "url":{"raw":"http://localhost:5000/api/auth/login"}} }
+        ]
+      },
+      {
+        "name": "Property",
+        "item": [
+          { "name": "Create Property", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"property_name\": \"Hotel Paradise\",\n  \"contact_no\": \"0771112223\",\n  \"location\": \"Colombo\"\n}"}, "url":{"raw":"http://localhost:5000/api/properties"}} },
+          { "name": "Get All Properties", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/properties"}} },
+          { "name": "Get Property by ID", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/properties/{{propertyId}}"}} },
+          { "name": "Update Property", "request": { "method":"PUT","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"contact_no\": \"0779998887\" }"}, "url":{"raw":"http://localhost:5000/api/properties/{{propertyId}}"}} },
+          { "name": "Delete Property", "request": { "method":"DELETE","url":{"raw":"http://localhost:5000/api/properties/{{propertyId}}"}} }
+        ]
+      },
+      {
+        "name": "Room",
+        "item": [
+          { "name": "Create Room", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"room_no\": \"101\",\n  \"property\": \"{{propertyId}}\",\n  \"room_type\": \"Deluxe\",\n  \"capacity\": 2,\n  \"base_rate\": 5000\n}"}, "url":{"raw":"http://localhost:5000/api/rooms"}} },
+          { "name": "Get All Rooms", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms"}} },
+          { "name": "Get Room by ID", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms/{{roomId}}"}} },
+          { "name": "Update Room", "request": { "method":"PUT","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"capacity\": 3 }"}, "url":{"raw":"http://localhost:5000/api/rooms/{{roomId}}"}} },
+          { "name": "Delete Room", "request": { "method":"DELETE","url":{"raw":"http://localhost:5000/api/rooms/{{roomId}}"}} },
+          { "name": "Get Rooms by Type", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms/type/Deluxe"}} },
+          { "name": "Get Rooms by Availability", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms/availability?available=true"}} },
+          { "name": "Get Rooms by Capacity", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms/capacity?min=2"}} },
+          { "name": "Get Rooms by Base Rate", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/rooms/baserate?min=1000&max=5000"}} }
+        ]
+      },
+      {
+        "name": "Reservation",
+        "item": [
+          { "name": "Create Reservation", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"user\": \"{{userId}}\",\n  \"customer\": \"{{customerId}}\",\n  \"check_in_date\": \"2025-08-20\",\n  \"check_out_date\": \"2025-08-22\",\n  \"status\": \"confirmed\"\n}"}, "url":{"raw":"http://localhost:5000/api/reservations"}} },
+          { "name": "Get All Reservations", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/reservations"}} },
+          { "name": "Get Reservation by ID", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/reservations/{{reservationId}}"}} },
+          { "name": "Update Reservation", "request": { "method":"PUT","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"status\": \"cancelled\" }"}, "url":{"raw":"http://localhost:5000/api/reservations/{{reservationId}}"}} },
+          { "name": "Delete Reservation", "request": { "method":"DELETE","url":{"raw":"http://localhost:5000/api/reservations/{{reservationId}}"}} },
+          { "name": "Get Reservations by Customer", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/reservations/customer/{{customerId}}"}} },
+          { "name": "Get Reservations by User", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/reservations/user/{{userId}}"}} },
+          { "name": "Filter Reservations by Date/Status", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/reservations/date?check_in=2025-08-20&check_out=2025-08-22&status=confirmed"}} }
+        ]
+      },
+      {
+        "name": "Service",
+        "item": [
+          { "name": "Create Service", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"reservation\": \"{{reservationId}}\",\n  \"service_type\": \"Spa\",\n  \"amount\": 2000\n}"}, "url":{"raw":"http://localhost:5000/api/services"}} },
+          { "name": "Get All Services", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/services"}} },
+          { "name": "Get Service by ID", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/services/{{serviceId}}"}} },
+          { "name": "Update Service", "request": { "method":"PUT","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"amount\": 2500 }"}, "url":{"raw":"http://localhost:5000/api/services/{{serviceId}}"}} },
+          { "name": "Delete Service", "request": { "method":"DELETE","url":{"raw":"http://localhost:5000/api/services/{{serviceId}}"}} },
+          { "name": "Get Services by Reservation", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/services/reservation/{{reservationId}}"}} }
+        ]
+      },
+      {
+        "name": "Payment",
+        "item": [
+          { "name": "Create Payment", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"reservation\": \"{{reservationId}}\",\n  \"payment_method\": \"Credit Card\",\n  \"amount_paid\": 5000\n}"}, "url":{"raw":"http://localhost:5000/api/payments"}} },
+          { "name": "Get All Payments", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/payments"}} },
+          { "name": "Get Payment by ID", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/payments/{{paymentId}}"}} },
+          { "name": "Update Payment", "request": { "method":"PUT","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{ \"amount_paid\": 5500 }"}, "url":{"raw":"http://localhost:5000/api/payments/{{paymentId}}"}} },
+          { "name": "Delete Payment", "request": { "method":"DELETE","url":{"raw":"http://localhost:5000/api/payments/{{paymentId}}"}} },
+          { "name": "Get Payment by Reservation", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/payments/reservation/{{reservationId}}"}} },
+          { "name": "Get Payment by Customer", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/payments/customer/{{customerId}}"}} },
+          { "name": "Get Total Income for Room", "request": { "method":"GET","url":{"raw":"http://localhost:5000/api/payments/room/{{roomId}}/total"}} }
+        ]
+      },
+      {
+        "name": "TravelCompany",
+        "item": [
+          { "name": "Create TravelCompany", "request": { "method":"POST","header":[{"key":"Content-Type","value":"application/json"}], "body":{"mode":"raw","raw":"{\n  \"name\": \"Jetwing Tours\"\n}"}, "url":{"raw":"http://localhost:5000/api/travelcompanies"}} },
+          { "name": "Get All TravelCompanies", "request": { "method": "GET", "url": { "raw": "http://localhost:5000/api/travelcompanies" } } },
+          { "name": "Get TravelCompany by ID", "request": { "method": "GET", "url": { "raw": "http://localhost:5000/api/travelcompanies/{{companyId}}" } } },
+          { "name": "Update TravelCompany", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"name\": \"Jetwing Holidays\" }" }, "url": { "raw": "http://localhost:5000/api/travelcompanies/{{companyId}}" } } },
+          { "name": "Delete TravelCompany", "request": { "method": "DELETE", "url": { "raw": "http://localhost:5000/api/travelcompanies/{{companyId}}" } } }
+        ]
+      },
+      {
+        "name": "TravelCompanyReservation",
+        "item": [
+          { "name": "Create TravelCompanyReservation", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"travel_company\": \"{{companyId}}\",\n  \"reservation\": \"{{reservationId}}\",\n  \"discount_rate\": 10\n}" }, "url": { "raw": "http://localhost:5000/api/travelcompanyreservations" } } },
+          { "name": "Get All TravelCompanyReservations", "request": { "method": "GET", "url": { "raw": "http://localhost:5000/api/travelcompanyreservations" } } },
+          { "name": "Get TravelCompanyReservation by ID", "request": { "method": "GET", "url": { "raw": "http://localhost:5000/api/travelcompanyreservations/{{tcReservationId}}" } } },
+          { "name": "Update TravelCompanyReservation", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"discount_rate\": 15 }" }, "url": { "raw": "http://localhost:5000/api/travelcompanyreservations/{{tcReservationId}}" } } },
+          { "name": "Delete TravelCompanyReservation", "request": { "method": "DELETE", "url": { "raw": "http://localhost:5000/api/travelcompanyreservations/{{tcReservationId}}" } } },
+          { "name": "Get Reservations by TravelCompany", "request": { "method": "GET", "url": { "raw": "http://localhost:5000/api/travelcompanyreservations/travelcompany/{{companyId}}" } } }
+        ]
+      }
+    ]
+  }
+    

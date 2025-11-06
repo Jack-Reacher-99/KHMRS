@@ -1,0 +1,211 @@
+2025-10-28 17:07:57:757 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:08:12:812 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:09:48:948 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:09:49:949 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:11:00:110 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:15:35:1535 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:18:12:1812 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:25:44:2544 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:27:13:2713 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:30:32:3032 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:30:34:3034 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 17:31:07:317 [31merror[39m: [31m❌ MongoDB connection error: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017[39m
+2025-10-28 17:38:22:3822 [31merror[39m: [31m❌ MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/[39m
+2025-10-28 18:01:01:11 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:01:03:13 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:01:46:146 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:01:48:148 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:08:27:827 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:08:28:828 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:09:30:930 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:09:31:931 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:12:18:1218 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:12:18:1218 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:12:18:1218 [33mwarn[39m: [33mRoom not found: 6900ba29cb8352e9fbb8acf3[39m
+2025-10-28 18:12:18:1218 [33mwarn[39m: [33mRoom not found: 6900ba2acb8352e9fbb8ad69[39m
+2025-10-28 18:12:18:1218 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:12:18:1218 [33mwarn[39m: [33mRoom not found for update: 6900ba29cb8352e9fbb8acf3[39m
+2025-10-28 18:12:18:1218 [33mwarn[39m: [33mRoom not found for update: 6900ba2acb8352e9fbb8adcb[39m
+2025-10-28 18:12:19:1219 [33mwarn[39m: [33mRoom not found for deletion: 6900ba29cb8352e9fbb8acf3[39m
+2025-10-28 18:12:19:1219 [33mwarn[39m: [33mRoom not found for deletion: 6900ba29cb8352e9fbb8acf3[39m
+2025-10-28 18:12:19:1219 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:12:19:1219 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:12:19:1219 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found: 6900ba2b54a322c876bb24b0[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found: 6900ba2c54a322c876bb251c[39m
+2025-10-28 18:12:20:1220 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found for update: 6900ba2b54a322c876bb24b0[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found for update: 6900ba2c54a322c876bb2546[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found for deletion: 6900ba2b54a322c876bb24b0[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found for deletion: 6900ba2b54a322c876bb24b0[39m
+2025-10-28 18:12:20:1220 [33mwarn[39m: [33mProperty not found for deletion: 6900ba2c54a322c876bb2571[39m
+2025-10-28 18:12:22:1222 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:12:23:1223 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:14:18:1418 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:14:18:1418 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:14:18:1418 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:14:18:1418 [33mwarn[39m: [33mProperty not found: 6900baa2f0eb30ad593bc37f[39m
+2025-10-28 18:14:18:1418 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:14:18:1418 [33mwarn[39m: [33mProperty not found for update: 6900baa2f0eb30ad593bc3ac[39m
+2025-10-28 18:14:19:1419 [33mwarn[39m: [33mProperty not found for deletion: 6900baa3f0eb30ad593bc3cd[39m
+2025-10-28 18:14:19:1419 [33mwarn[39m: [33mProperty not found for deletion: 6900baa3f0eb30ad593bc3df[39m
+2025-10-28 18:14:20:1420 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:14:22:1422 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:14:42:1442 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:14:42:1442 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:14:42:1442 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:14:43:1443 [33mwarn[39m: [33mProperty not found: 6900babbac5679719780e513[39m
+2025-10-28 18:14:43:1443 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:14:43:1443 [33mwarn[39m: [33mProperty not found for update: 6900babbac5679719780e540[39m
+2025-10-28 18:14:43:1443 [33mwarn[39m: [33mProperty not found for deletion: 6900babbac5679719780e561[39m
+2025-10-28 18:14:43:1443 [33mwarn[39m: [33mProperty not found for deletion: 6900babbac5679719780e573[39m
+2025-10-28 18:14:45:1445 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:14:46:1446 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:15:55:1555 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:15:55:1555 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:15:55:1555 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:15:56:1556 [33mwarn[39m: [33mProperty not found: 6900bb0410f1ce76bef92acd[39m
+2025-10-28 18:15:56:1556 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:15:56:1556 [33mwarn[39m: [33mProperty not found for update: 6900bb0410f1ce76bef92afa[39m
+2025-10-28 18:15:56:1556 [33mwarn[39m: [33mProperty not found for deletion: 6900bb0410f1ce76bef92b1b[39m
+2025-10-28 18:15:56:1556 [33mwarn[39m: [33mProperty not found for deletion: 6900bb0410f1ce76bef92b2d[39m
+2025-10-28 18:15:58:1558 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:16:01:161 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:16:03:163 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:16:03:163 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-10-28 18:16:03:163 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:16:04:164 [33mwarn[39m: [33mRoom not found: 6900bb0c58aa433c1961a01f[39m
+2025-10-28 18:16:04:164 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:16:05:165 [33mwarn[39m: [33mRoom not found for update: 6900bb0d58aa433c1961a084[39m
+2025-10-28 18:16:05:165 [33mwarn[39m: [33mRoom not found for deletion: 6900bb0d58aa433c1961a0a5[39m
+2025-10-28 18:16:35:1635 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:16:35:1635 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-10-28 18:16:35:1635 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:16:36:1636 [33mwarn[39m: [33mRoom not found: 6900bb2ca470064678eeffc3[39m
+2025-10-28 18:16:36:1636 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:16:37:1637 [33mwarn[39m: [33mRoom not found for update: 6900bb2da470064678ef0028[39m
+2025-10-28 18:16:37:1637 [33mwarn[39m: [33mRoom not found for deletion: 6900bb2da470064678ef0049[39m
+2025-10-28 18:16:38:1638 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:16:39:1639 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:16:39:1639 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:16:39:1639 [33mwarn[39m: [33mProperty not found: 6900bb2fc68e7416fb4c55dd[39m
+2025-10-28 18:16:39:1639 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:16:40:1640 [33mwarn[39m: [33mProperty not found for update: 6900bb30c68e7416fb4c560a[39m
+2025-10-28 18:16:40:1640 [33mwarn[39m: [33mProperty not found for deletion: 6900bb30c68e7416fb4c562b[39m
+2025-10-28 18:16:40:1640 [33mwarn[39m: [33mProperty not found for deletion: 6900bb30c68e7416fb4c563d[39m
+2025-10-28 18:16:43:1643 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:16:46:1646 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:19:08:198 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:19:08:198 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-10-28 18:19:08:198 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:19:09:199 [33mwarn[39m: [33mRoom not found: 6900bbc5a4091b5bd8647667[39m
+2025-10-28 18:19:09:199 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:19:10:1910 [33mwarn[39m: [33mRoom not found for update: 6900bbc6a4091b5bd86476cc[39m
+2025-10-28 18:19:10:1910 [33mwarn[39m: [33mRoom not found for deletion: 6900bbc6a4091b5bd86476ed[39m
+2025-10-28 18:19:14:1914 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:19:16:1916 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:19:16:1916 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:19:16:1916 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:19:17:1917 [33mwarn[39m: [33mProperty not found: 6900bbcdd1d02a04af0b5f70[39m
+2025-10-28 18:19:17:1917 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:19:17:1917 [33mwarn[39m: [33mProperty not found for update: 6900bbcdd1d02a04af0b5f9d[39m
+2025-10-28 18:19:18:1918 [33mwarn[39m: [33mProperty not found for deletion: 6900bbced1d02a04af0b5fbe[39m
+2025-10-28 18:19:18:1918 [33mwarn[39m: [33mProperty not found for deletion: 6900bbced1d02a04af0b5fd0[39m
+2025-10-28 18:19:23:1923 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:23:20:2320 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:23:22:2322 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:23:22:2322 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:23:22:2322 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:23:23:2323 [33mwarn[39m: [33mProperty not found: 6900bcc35af540983cfb7a32[39m
+2025-10-28 18:23:24:2324 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:23:24:2324 [33mwarn[39m: [33mProperty not found for update: 6900bcc45af540983cfb7a5f[39m
+2025-10-28 18:23:24:2324 [33mwarn[39m: [33mProperty not found for deletion: 6900bcc45af540983cfb7a80[39m
+2025-10-28 18:23:25:2325 [33mwarn[39m: [33mProperty not found for deletion: 6900bcc45af540983cfb7a92[39m
+2025-10-28 18:23:27:2327 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:23:27:2327 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-10-28 18:23:27:2327 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:23:28:2328 [33mwarn[39m: [33mRoom not found: 6900bcc8478138554e33b227[39m
+2025-10-28 18:23:28:2328 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:23:29:2329 [33mwarn[39m: [33mRoom not found for update: 6900bcc9478138554e33b28c[39m
+2025-10-28 18:23:29:2329 [33mwarn[39m: [33mRoom not found for deletion: 6900bcc9478138554e33b2ad[39m
+2025-10-28 18:23:34:2334 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:54:37:5437 [31merror[39m: [31mError during check-out: Cannot read properties of undefined (reading 'base_rate')[39m
+2025-10-28 18:54:37:5437 [31merror[39m: [31mError during check-out: Cannot read properties of undefined (reading 'base_rate')[39m
+2025-10-28 18:54:41:5441 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-10-28 18:54:41:5441 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-10-28 18:54:41:5441 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-10-28 18:54:42:5442 [33mwarn[39m: [33mRoom not found: 6900c41afade86a1c92b2d3d[39m
+2025-10-28 18:54:42:5442 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-10-28 18:54:43:5443 [33mwarn[39m: [33mRoom not found for update: 6900c41bfade86a1c92b2da2[39m
+2025-10-28 18:54:43:5443 [33mwarn[39m: [33mRoom not found for deletion: 6900c41bfade86a1c92b2dc3[39m
+2025-10-28 18:54:48:5448 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 18:54:50:5450 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-28 18:54:50:5450 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-10-28 18:54:51:5451 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-10-28 18:54:51:5451 [33mwarn[39m: [33mProperty not found: 6900c423cb9464b0822b2ce6[39m
+2025-10-28 18:54:52:5452 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-10-28 18:54:52:5452 [33mwarn[39m: [33mProperty not found for update: 6900c424cb9464b0822b2d13[39m
+2025-10-28 18:54:52:5452 [33mwarn[39m: [33mProperty not found for deletion: 6900c424cb9464b0822b2d34[39m
+2025-10-28 18:54:52:5452 [33mwarn[39m: [33mProperty not found for deletion: 6900c424cb9464b0822b2d46[39m
+2025-10-28 18:54:56:5456 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-10-28 23:03:19:319 [31merror[39m: [31mError creating reservation: Reservation validation failed: customer: Path `customer` is required.[39m
+2025-10-29 00:33:42:3342 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required., property_name: Path `property_name` is required.[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:06:41:641 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:11:711 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-29 16:07:24:724 [31merror[39m: [31mLogin error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-10-30 02:37:28:3728 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-10-31 23:04:21:421 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: hotelDB_dev.rooms index: room_no_1 dup key: { room_no: "2323" }[39m
+2025-11-01 02:24:41:2441 [31merror[39m: [31mError creating reservation: Reservation validation failed: customer: Path `customer` is required.[39m
+2025-11-01 03:10:32:1032 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 03:10:32:1032 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 03:10:32:1032 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 03:10:32:1032 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 03:10:32:1032 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 03:10:35:1035 [31merror[39m: [31mAuth middleware error: getaddrinfo ENOTFOUND ac-k6a4kql-shard-00-00.xpmnu7r.mongodb.net[39m
+2025-11-01 16:12:52:1252 [31merror[39m: [31mError updating property: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Property"[39m
+2025-11-01 16:13:04:134 [31merror[39m: [31mError updating property: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Property"[39m
+2025-11-02 07:32:18:3218 [31merror[39m: [31mAuth middleware error: connection <monitor> to 159.41.166.46:27017 closed[39m
+2025-11-02 07:32:18:3218 [31merror[39m: [31mAuth middleware error: connection <monitor> to 159.41.166.46:27017 closed[39m
+2025-11-02 07:32:18:3218 [31merror[39m: [31mAuth middleware error: connection <monitor> to 159.41.166.46:27017 closed[39m
+2025-11-02 07:32:18:3218 [31merror[39m: [31mAuth middleware error: connection <monitor> to 159.41.166.46:27017 closed[39m
+2025-11-02 07:32:18:3218 [31merror[39m: [31mAuth middleware error: connection <monitor> to 159.41.166.46:27017 closed[39m
+2025-11-06 19:00:03:03 [31merror[39m: [31mEmail send attempt 1 failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to[39m
+[31m535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29650c5c71dsm28981895ad.31 - gsmtp[39m
+2025-11-06 19:00:06:06 [31merror[39m: [31mEmail send attempt 2 failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to[39m
+[31m535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2965096b8d1sm29086635ad.19 - gsmtp[39m
+2025-11-06 19:00:09:09 [31merror[39m: [31mEmail send attempt 3 failed: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to[39m
+[31m535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29651c7c841sm29520705ad.72 - gsmtp[39m
+2025-11-06 19:00:09:09 [31merror[39m: [31mFailed to send no-show billing email: Failed to send email after 3 attempts: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to[39m
+[31m535 5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-29651c7c841sm29520705ad.72 - gsmtp[39m
+2025-11-06 19:07:52:752 [31merror[39m: [31mError updating property: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Property"[39m
+2025-11-06 19:32:13:3213 [31merror[39m: [31mError during check-out: Cannot read properties of undefined (reading 'base_rate')[39m
+2025-11-06 19:32:13:3213 [31merror[39m: [31mError during check-out: Cannot read properties of undefined (reading 'base_rate')[39m
+2025-11-06 19:32:15:3215 [31merror[39m: [31mError creating room: Room validation failed: room_type: `INVALID_TYPE` is not a valid enum value for path `room_type`.[39m
+2025-11-06 19:32:15:3215 [31merror[39m: [31mError creating room: E11000 duplicate key error collection: test.rooms index: room_no_1 dup key: { room_no: "R101" }[39m
+2025-11-06 19:32:15:3215 [31merror[39m: [31mError creating room: Room validation failed: capacity: Path `capacity` (-1) is less than minimum allowed value (1).[39m
+2025-11-06 19:32:16:3216 [33mwarn[39m: [33mRoom not found: 690caa68dc57b53736ef659a[39m
+2025-11-06 19:32:16:3216 [33mwarn[39m: [33mInvalid room type: INVALID_TYPE[39m
+2025-11-06 19:32:17:3217 [33mwarn[39m: [33mRoom not found for update: 690caa69dc57b53736ef6606[39m
+2025-11-06 19:32:17:3217 [33mwarn[39m: [33mRoom not found for deletion: 690caa69dc57b53736ef6629[39m
+2025-11-06 19:32:20:3220 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-11-06 19:32:22:3222 [31merror[39m: [31mError creating property: Property validation failed: contact_no: Invalid phone number format[39m
+2025-11-06 19:32:22:3222 [31merror[39m: [31mError creating property: Property validation failed: location: Path `location` is required., contact_no: Path `contact_no` is required.[39m
+2025-11-06 19:32:22:3222 [31merror[39m: [31mError creating property: Property validation failed: property_name: Path `property_name` (`A`) is shorter than the minimum allowed length (2).[39m
+2025-11-06 19:32:22:3222 [33mwarn[39m: [33mProperty not found: 690caa6e6b04a51a6c68a15c[39m
+2025-11-06 19:32:22:3222 [31merror[39m: [31mError fetching property: Cast to ObjectId failed for value "invalid-id" (type string) at path "_id" for model "Property"[39m
+2025-11-06 19:32:23:3223 [33mwarn[39m: [33mProperty not found for update: 690caa6f6b04a51a6c68a18c[39m
+2025-11-06 19:32:23:3223 [33mwarn[39m: [33mProperty not found for deletion: 690caa6f6b04a51a6c68a1af[39m
+2025-11-06 19:32:23:3223 [33mwarn[39m: [33mProperty not found for deletion: 690caa6f6b04a51a6c68a1c2[39m
+2025-11-06 19:32:26:3226 [31merror[39m: [31mAuth middleware error: jwt malformed[39m
+2025-11-06 19:59:54:5954 [31merror[39m: [31mUpdate customer error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Customer"[39m
+2025-11-06 20:00:10:010 [31merror[39m: [31mUpdate customer error: Cast to ObjectId failed for value "undefined" (type string) at path "_id" for model "Customer"[39m

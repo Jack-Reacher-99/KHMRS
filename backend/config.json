@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "MONGO_URI": "mongodb+srv://user:user@cluster0.xpmnu7r.mongodb.net/hotelDB_dev?retryWrites=true&w=majority&appName=Cluster0",
+    "JWT_SECRET": "yourSecretKeyHere_dev",
+    "PORT": 5000
+  },
+  "test": {
+    "MONGO_URI": "mongodb+srv://user:user@cluster0.xpmnu7r.mongodb.net/hotelDB_test?retryWrites=true&w=majority&appName=Cluster0",
+    "JWT_SECRET": "yourSecretKeyHere_test",
+    "PORT": 5001
+  }
+}
